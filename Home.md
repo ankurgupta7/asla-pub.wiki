@@ -383,22 +383,22 @@ Parameter tuning was performed using grid search cross validation over a range o
 
 * k-Nearest Neighbor
 <br>
-<img src="/ml_analysis/plot/kNN_CV.png", height=400>
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis/plot/kNN_CV.png", height=400>
 * Random Forest
 <br>
-<img src="/ml_analysis/plot/RF_CV.png", height=400>
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis/plot/RF_CV.png", height=400>
 * Linear SVM
 <br>
-<img src="/ml_analysis/plot/SVM_CV.png", height=400>
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis/plot/SVM_CV.png", height=400>
 * Decision Trees
 <br>
-<img src="/ml_analysis/plot/DecisionTree_CV.png", height=400>
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis/plot/DecisionTree_CV.png", height=400>
 
 **8.3.3 Model Comparison**
 
 The best accuracy(~84%) we got was for a Random Forest model, however we went with the Linear SVM classifier, mainly due to its stability and the time taken for training as compared to Random Forest. The bar plot below shows the comparison based on the cv-accuracy.
 <br>
-<img src="/ml_analysis/plot/class_comp.png", width=800>
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis/plot/class_comp.png", width=800>
 
 The final model used for prediction was trained on all 2080 data points.
 
@@ -445,7 +445,7 @@ Signs with low scores
 |:-------------:|:-------------:|:-------------:|
 |<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group1.png", width=170>|<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group2.png", width=100>|<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group3.png", width=100>|
 
-All the code related to the analysis is placed [here](https://github.com/jhu-oose/2016-group-15/tree/master/ml_analysis).
+All the code related to the analysis is placed [here](https://github.com/jhu-oose/2016-group-15/tree/masterhttps://github.com/ankurgupta7/asla-pub/blob/master/ml_analysis).
 <a name="a10"/>
 
 ### 9. Current Iteration

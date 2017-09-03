@@ -91,22 +91,22 @@ Create a software package that provides services for people with hearing and spe
 #### User
 
 <br/>Home<br/>
-<img alt="home" src="../..//wikiresources/snapshots/home.PNG">
+<img alt="home" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/home.PNG">
 <br/>signup-user<br/>
-<img alt="signup-user" src="../..//wikiresources/snapshots/signup.PNG">
+<img alt="signup-user" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/signup.PNG">
 <br/>user-expert-login<br/>
 
 #### Expert
 
 <br/>expert_signup<br/>
-<img alt="expert_signup" src="../..//wikiresources/snapshots/expert_signup.PNG">
+<img alt="expert_signup" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/expert_signup.PNG">
 
 #### Shared User-Expert UI
 
 <br/>Expert-User Logged-in Screen<br/>
-<img alt="user-expert-login" src="../..//wikiresources/snapshots/login.PNG">
+<img alt="user-expert-login" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/login.PNG">
 <br/>thankyou<br/>
-<img alt="thankyou" src="../..//wikiresources/snapshots/thankyou.PNG">
+<img alt="thankyou" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/thankyou.PNG">
 
 
 
@@ -116,35 +116,35 @@ Create a software package that provides services for people with hearing and spe
 ####  User
 
 <br/>User Login Window<br/>
-<img alt="user-login-binary" src="../..//wikiresources/snapshots/login_bin.PNG">
+<img alt="user-login-binary" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/login_bin.PNG">
 <br/>Leap NOT Connected<br/>
-<img alt="home" src="../..//wikiresources/snapshots/bin-gesture-noleap.PNG">
+<img alt="home" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/bin-gesture-noleap.PNG">
 <br/>Spacebar to Start Recording<br/>
-<img alt="home" src="../..//wikiresources/snapshots/bin-gesture-spacebar.PNG">
+<img alt="home" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/bin-gesture-spacebar.PNG">
 
 <br/>gesture-mode-binary<br/>
-![gesture-mode-binary](../../wikiresources/snapshots/bin-gesture.PNG)
+[gesture-mode-binary](../../(wikiresources/snapshots/bin-gesture.PNG)
 <br/>profile-binary<br/>
-<img alt="profile-binary" src="../..//wikiresources/snapshots/bin-profile.PNG">
+<img alt="profile-binary" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/bin-profile.PNG">
 
 
 ####  Expert
 
 <br/>expert_login_binary<br/>
-<img alt="expert_login_binary" src="../..//wikiresources/snapshots/expert_login_bin.PNG">
+<img alt="expert_login_binary" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/expert_login_bin.PNG">
 <br/>expert-training-binary<br/>
-<img alt="expert-training-binary" src="../..//wikiresources/snapshots/expert_bin.PNG">
+<img alt="expert-training-binary" src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/snapshots/expert_bin.PNG">
 
 <a name="a5"/>
 
 ### 5.Domain Analysis
 
 <br/>UML for UI<br/>
-<img src="../..//wikiresources/uml/ui.png">
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/uml/ui.png">
 <br/>UML for Native Backend<br/>
-<img src="../..//wikiresources/uml/native_backend.png">
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/uml/native_backend.png">
 <br/>UML for Server Backend<br/>
-<img src="../..//wikiresources/uml/server_backend.png">
+<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/uml/server_backend.png">
 
 
 <a name="a6"/>
@@ -443,7 +443,7 @@ Signs with low scores
 
 |Group 1|Group 2| Group 3|
 |:-------------:|:-------------:|:-------------:|
-|<img src="../..//wikiresources/signs/group1.png", width=170>|<img src="../..//wikiresources/signs/group2.png", width=100>|<img src="../..//wikiresources/signs/group3.png", width=100>|
+|<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group1.png", width=170>|<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group2.png", width=100>|<img src="https://github.com/ankurgupta7/asla-pub/blob/master/wikiresources/signs/group3.png", width=100>|
 
 All the code related to the analysis is placed [here](https://github.com/jhu-oose/2016-group-15/tree/master/ml_analysis).
 <a name="a10"/>

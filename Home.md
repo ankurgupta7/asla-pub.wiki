@@ -1,7 +1,9 @@
 # Iteration 6
 # asl-a
 
-#### Table of Contents  
+
+####  Table of Contents  
+
 
 1. [Team Info](#a1)
 2. [Vision Statement](#a2)
@@ -18,15 +20,21 @@
 
 
 <a name="a1"/>
+
+
 ### 1. Team info
-Group #15
+
+
 * Trevor Bonjour
 * Srinivas Suresh Kumar
 * Ankur Gupta
 * Iskandar Atakhodjaev
 
 <a name="a2"/>
+
+
 ### 2. Vision Statement
+
 
 Create a software package that provides services for people with hearing and speech impairment. The core service will be the conversion of American Sign Language(ASL), read using a Leap Motion, to text/audio. Applying machine learning classification algorithms to data extrapolated from a 3D Leap Motion Sensor, we plan to create a ASL recognition system with an instant text and audio output. For the purpose of the project we wish to incorporate 26 english letters. On top of the core service, the package may include:
 
@@ -36,12 +44,22 @@ Create a software package that provides services for people with hearing and spe
 * Additional training service with feedback stating how far/close the user is from the expected hand gesture
 
 <a name="a3"/>
+
+
 ### 3.Features
-#### Website
+
+
+
+####  Website
+
+
 * User can login/sign-up
 * User can download the software as a binary package
 
-#### Binary package
+
+####  Binary package
+
+
 * Upon running the software, user shall see the welcome page with username and password text fields 
 * User can login
 * User can edit his/her account settings
@@ -61,28 +79,42 @@ Create a software package that provides services for people with hearing and spe
 * (Extended) Physical ASL training provided using Leap Motion
 
 <a name="a4"/>
+
 ### 4. UI Sketches
+
+
 
 ###Website : Login, Signup, Download
 
-####User
+
+
+#### User
+
 <br/>Home<br/>
 <img alt="home" src="/wikiresources/snapshots/home.PNG">
 <br/>signup-user<br/>
 <img alt="signup-user" src="/wikiresources/snapshots/signup.PNG">
 <br/>user-expert-login<br/>
-####Expert
+
+#### Expert
+
 <br/>expert_signup<br/>
 <img alt="expert_signup" src="/wikiresources/snapshots/expert_signup.PNG">
-####Shared User-Expert UI
+
+#### Shared User-Expert UI
+
 <br/>Expert-User Logged-in Screen<br/>
 <img alt="user-expert-login" src="/wikiresources/snapshots/login.PNG">
 <br/>thankyou<br/>
 <img alt="thankyou" src="/wikiresources/snapshots/thankyou.PNG">
 
 
+
 ###Native Binary UI:
-#### User
+
+
+####  User
+
 <br/>User Login Window<br/>
 <img alt="user-login-binary" src="/wikiresources/snapshots/login_bin.PNG">
 <br/>Leap NOT Connected<br/>
@@ -95,14 +127,18 @@ Create a software package that provides services for people with hearing and spe
 <br/>profile-binary<br/>
 <img alt="profile-binary" src="/wikiresources/snapshots/bin-profile.PNG">
 
-#### Expert
+
+####  Expert
+
 <br/>expert_login_binary<br/>
 <img alt="expert_login_binary" src="/wikiresources/snapshots/expert_login_bin.PNG">
 <br/>expert-training-binary<br/>
 <img alt="expert-training-binary" src="/wikiresources/snapshots/expert_bin.PNG">
 
 <a name="a5"/>
+
 ### 5.Domain Analysis
+
 <br/>UML for UI<br/>
 <img src="/wikiresources/uml/ui.png">
 <br/>UML for Native Backend<br/>
@@ -112,9 +148,15 @@ Create a software package that provides services for people with hearing and spe
 
 
 <a name="a6"/>
+
 ### 6. Use-cases
-####User
-#####SignUp(Website)
+
+
+#### User
+
+
+#### #SignUp(Website)
+
 1. User accesses the website
 2. User is presented with an introduction, a signup button and a login button
 3. User clicks on the Signup button on the website
@@ -130,7 +172,9 @@ Create a software package that provides services for people with hearing and spe
 9. User is now served a link to 'asla-user-application-binary' for downloading
 10. User is redirected to a Thank You for Downloading page
 
-#####Logging in(Native Binary)
+
+#### #Logging in(Native Binary)
+
 1. User runs the dowloaded asla-user-application-binary
 2. User fills in the username and password he chose while signing up
 3. Clicks on LogIn Button
@@ -141,7 +185,9 @@ Create a software package that provides services for people with hearing and spe
 	4. User's info is downloaded and synced
 5. User is taken to Gesture Mode by default
     
-#####Update User Profile (Native binary)
+
+#### #Update User Profile (Native binary)
+
 1. User Logs In
 2. User clicks on the 'Profile' 
 3. Application displays Profile Form
@@ -150,7 +196,9 @@ Create a software package that provides services for people with hearing and spe
 6. User clicks on 'Apply'
 7. Profile data is sent to the Server
 
-#####Mode Selection(Native Binary)
+
+#### #Mode Selection(Native Binary)
+
 1. User logs in
 2. User selects one of the following modes:
     1. Gesture Mode (Default)
@@ -158,7 +206,9 @@ Create a software package that provides services for people with hearing and spe
     3. Custom Gesture Mode (Extended)
     4. Learn-ASL Mode (Extended)
 
-#####Gesture Mode(Native Binary)
+
+#### #Gesture Mode(Native Binary)
+
 1. User logs in
 2. User is asked to connect the Leap Motion sensor if not connected
 3. If logged in for the first time, calibration of sensor is initiated
@@ -174,31 +224,45 @@ Create a software package that provides services for people with hearing and spe
 8. User proceeds to make remaining gestures
 9. User hits spacebar to stop the recognition process
 
-#####Calibration (Native Binary)
+
+#### #Calibration (Native Binary)
+
 1. User places the hand in the sensor's view and follows the directions
 2. If calibration is not successful, user needs to repeat the process
 3. If calibration is successful, user proceeds to recognition process 
 
-#####Sync with Server(Native Binary)
+
+#### #Sync with Server(Native Binary)
+
 1. User Logs in
 2. Application checks the latest Global Model from Server
 3. If Global Model has changed, update the local copy of Global Model
 4. User selects mode
 
-#####Re-installing the Binary
+
+#### #Re-installing the Binary
+
 1. User logs in to the website to download the binary
 2. User installs the binary
 3. User logs in to his account from the native application.
 4. All data is synced from the server
 
-####Expert
-#####SignUp (Website)
+
+#### Expert
+
+
+#### #SignUp (Website)
+
 1. Expert keys in his authentication token(sent via email), which prompts a download for the expert binary
 
-#####Logging in (Native Binary)
+
+#### #Logging in (Native Binary)
+
 1. Expert keys in his authentication key to log in
 
-#####Model Training
+
+#### #Model Training
+
 1. Expert logs in
 2. Expert is asked to connect the Leap Motion sensor if not connected
 3. If logged in for the first time, calibration of sensor is initiated
@@ -220,15 +284,23 @@ Create a software package that provides services for people with hearing and spe
         2. Success notification is sent to expert
     3. Server updates the Global Model
 
-#####Calibration (Native Binary)
+
+#### #Calibration (Native Binary)
+
 1. Expert places the hand in the sensor's view and follows the directions
 2. If calibration is not successful, expert needs to repeat the process
 3. If calibration is successful, expert proceeds to training process
 
 <a name="a7"/>
+
 ### 7. Architecture
-#### Overview
-#####Client-Server Communication
+
+
+####  Overview
+
+
+#### #Client-Server Communication
+
 Our project predominantly uses HTTP to facilitate communication between the client binary and the server. The potential uses cases include updating the global models and training to use the custom gesture model. These requests are HTTP posts which include a JSON payload of authentication tokens and either raw Leap Motion data or trained model
 eg:
 <br/>{<br/>
@@ -236,14 +308,20 @@ eg:
     userid: "80085"<br/>
     model: [a1, a2, a3]<br/>
 }<br/>
-#####User - Binary Interaction
+
+#### #User - Binary Interaction
+
 The user interacts with a UI generated by QT and powered by Python. The binary includes Leap Motion libraries for Python and Javascript that will facilitate communication with the Leap Motion device. The Javascript Leap Motion libraries in conjunction with Three.js allow a visualizer that renders a live skeletal view of the user's ongoing interaction with Leap Motion. The skeletal structure of the hand is rendered by performing calculations with the orientation of the hand and subjecting it to the Phong model of shading. The Python portion of the binary is responsible for
 i. handling requesting JSON data via HTTP outlined in the paragraph above
 ii. interfaces with the Leap Motion to capture data for prediction of gestures
 iii. predicting labels from the model for gestures performed by processing live Leap Motion data using numpy and scipy
-##### Server Model Training and Data processing
+
+#### # Server Model Training and Data processing
+
 The server persists the raw data that was received into a database, MongoDB. This data is then parsed by the Machine learning toolkit (scikit-learn) with the help of data processing libraries like numpy and scipy and a model is created. This model is then sent out to users so that they have access to the latest gestures and persisted in the database. This is all facilitated via the communication protocols outlined in paragraph 1.
-##### Website
+
+#### # Website
+
 All website communication happens via the methods and tactics outlined in paragraph 1
 [<img src="https://raw.githubusercontent.com/atah1991/Files/master/Deployment2.png">](https://raw.githubusercontent.com/atah1991/Files/master/Deployment2.png)
 * **Native UI Toolkits**: [QT](https://www.qt.io/), [PyQT](https://riverbankcomputing.com/software/pyqt/intro), [Three.js](https://threejs.org/) for skeletal visualizer
@@ -256,9 +334,13 @@ All website communication happens via the methods and tactics outlined in paragr
 * **Database**: [MongoDB] (https://www.mongodb.com/)
 
 <a name="a11"/>
+
 ### 8. Machine Learning Analysis:
 
-#### 8.1 Data Collection
+
+
+####  8.1 Data Collection
+
 
 The data for training was collected from all of the team members. Each memeber used the expert module to collect the data. 
 
@@ -274,7 +356,9 @@ Data collection steps:
 
 In total 2080 data points were collected, with each alphabet having 80 rows.
 
-#### 8.2 Machine Learning Algorithms
+
+####  8.2 Machine Learning Algorithms
+
 
 The following Machine Learning algorithms were used:
 
@@ -285,7 +369,9 @@ The following Machine Learning algorithms were used:
 
 We tried several other models, but the performance were not at par with these. 
 
-#### 8.3 Model Selection
+
+####  8.3 Model Selection
+
 
 **8.3.1 Leave One Group Out Cross-Validation**
 
@@ -317,7 +403,9 @@ The best accuracy(~84%) we got was for a Random Forest model, however we went wi
 The final model used for prediction was trained on all 2080 data points.
 
 
-#### 8.3 Alphabet Prediction
+
+####  8.3 Alphabet Prediction
+
 
 The following table gives the f1 score for each letter
 
@@ -359,7 +447,9 @@ Signs with low scores
 
 All the code related to the analysis is placed [here](https://github.com/jhu-oose/2016-group-15/tree/master/ml_analysis).
 <a name="a10"/>
+
 ### 9. Current Iteration
+
 
 * Fixed the thread-related bugs to show correct messages in QT windows
 * The model files with time stamps are fetched and updated correctly
@@ -368,7 +458,9 @@ All the code related to the analysis is placed [here](https://github.com/jhu-oos
 
 
 <a name="a12"/>
+
 ### 10. Next Iteration
+
 
 * Implement the 'User defined signs' feature
 * Collect more data from 'ASL experts'
@@ -376,13 +468,17 @@ All the code related to the analysis is placed [here](https://github.com/jhu-oos
 * More stringent testing and fixing of minor bugs
 
 <a name="a13"/>
+
 ### 11. Long Term 
+
 
 * Make the application cross-platform, currently only runs on Linux
 * Implement for words/phrases
 * Incorporate the use of a web camera along with the leap motion controller
 
 <a name="a8"/>
+
 ### 12. Resources and references
+
 * [American Sign Language Recognition Using Leap Motion Sensor](https://www.researchgate.net/publication/281746704_American_Sign_Language_Recognition_Using_Leap_Motion_Sensor)
 * [Leap Motion API](https://developer.leapmotion.com/documentation/python/index.html)

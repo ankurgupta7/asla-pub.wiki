@@ -91,22 +91,22 @@ Create a software package that provides services for people with hearing and spe
 #### User
 
 <br/>Home<br/>
-<img alt="home" src="/wikiresources/snapshots/home.PNG">
+<img alt="home" src="../..//wikiresources/snapshots/home.PNG">
 <br/>signup-user<br/>
-<img alt="signup-user" src="/wikiresources/snapshots/signup.PNG">
+<img alt="signup-user" src="../..//wikiresources/snapshots/signup.PNG">
 <br/>user-expert-login<br/>
 
 #### Expert
 
 <br/>expert_signup<br/>
-<img alt="expert_signup" src="/wikiresources/snapshots/expert_signup.PNG">
+<img alt="expert_signup" src="../..//wikiresources/snapshots/expert_signup.PNG">
 
 #### Shared User-Expert UI
 
 <br/>Expert-User Logged-in Screen<br/>
-<img alt="user-expert-login" src="/wikiresources/snapshots/login.PNG">
+<img alt="user-expert-login" src="../..//wikiresources/snapshots/login.PNG">
 <br/>thankyou<br/>
-<img alt="thankyou" src="/wikiresources/snapshots/thankyou.PNG">
+<img alt="thankyou" src="../..//wikiresources/snapshots/thankyou.PNG">
 
 
 
@@ -116,35 +116,35 @@ Create a software package that provides services for people with hearing and spe
 ####  User
 
 <br/>User Login Window<br/>
-<img alt="user-login-binary" src="/wikiresources/snapshots/login_bin.PNG">
+<img alt="user-login-binary" src="../..//wikiresources/snapshots/login_bin.PNG">
 <br/>Leap NOT Connected<br/>
-<img alt="home" src="/wikiresources/snapshots/bin-gesture-noleap.PNG">
+<img alt="home" src="../..//wikiresources/snapshots/bin-gesture-noleap.PNG">
 <br/>Spacebar to Start Recording<br/>
-<img alt="home" src="/wikiresources/snapshots/bin-gesture-spacebar.PNG">
+<img alt="home" src="../..//wikiresources/snapshots/bin-gesture-spacebar.PNG">
 
 <br/>gesture-mode-binary<br/>
-<img alt="gesture-mode-binary" src="/wikiresources/snapshots/bin-gesture.PNG">
+![gesture-mode-binary](../../wikiresources/snapshots/bin-gesture.PNG)
 <br/>profile-binary<br/>
-<img alt="profile-binary" src="/wikiresources/snapshots/bin-profile.PNG">
+<img alt="profile-binary" src="../..//wikiresources/snapshots/bin-profile.PNG">
 
 
 ####  Expert
 
 <br/>expert_login_binary<br/>
-<img alt="expert_login_binary" src="/wikiresources/snapshots/expert_login_bin.PNG">
+<img alt="expert_login_binary" src="../..//wikiresources/snapshots/expert_login_bin.PNG">
 <br/>expert-training-binary<br/>
-<img alt="expert-training-binary" src="/wikiresources/snapshots/expert_bin.PNG">
+<img alt="expert-training-binary" src="../..//wikiresources/snapshots/expert_bin.PNG">
 
 <a name="a5"/>
 
 ### 5.Domain Analysis
 
 <br/>UML for UI<br/>
-<img src="/wikiresources/uml/ui.png">
+<img src="../..//wikiresources/uml/ui.png">
 <br/>UML for Native Backend<br/>
-<img src="/wikiresources/uml/native_backend.png">
+<img src="../..//wikiresources/uml/native_backend.png">
 <br/>UML for Server Backend<br/>
-<img src="/wikiresources/uml/server_backend.png">
+<img src="../..//wikiresources/uml/server_backend.png">
 
 
 <a name="a6"/>
@@ -155,7 +155,7 @@ Create a software package that provides services for people with hearing and spe
 #### User
 
 
-#### #SignUp(Website)
+##### SignUp(Website)
 
 1. User accesses the website
 2. User is presented with an introduction, a signup button and a login button
@@ -173,7 +173,7 @@ Create a software package that provides services for people with hearing and spe
 10. User is redirected to a Thank You for Downloading page
 
 
-#### #Logging in(Native Binary)
+##### Logging in(Native Binary)
 
 1. User runs the dowloaded asla-user-application-binary
 2. User fills in the username and password he chose while signing up
@@ -186,7 +186,7 @@ Create a software package that provides services for people with hearing and spe
 5. User is taken to Gesture Mode by default
     
 
-#### #Update User Profile (Native binary)
+##### Update User Profile (Native binary)
 
 1. User Logs In
 2. User clicks on the 'Profile' 
@@ -197,7 +197,7 @@ Create a software package that provides services for people with hearing and spe
 7. Profile data is sent to the Server
 
 
-#### #Mode Selection(Native Binary)
+##### Mode Selection(Native Binary)
 
 1. User logs in
 2. User selects one of the following modes:
@@ -207,7 +207,7 @@ Create a software package that provides services for people with hearing and spe
     4. Learn-ASL Mode (Extended)
 
 
-#### #Gesture Mode(Native Binary)
+##### Gesture Mode(Native Binary)
 
 1. User logs in
 2. User is asked to connect the Leap Motion sensor if not connected
@@ -225,14 +225,14 @@ Create a software package that provides services for people with hearing and spe
 9. User hits spacebar to stop the recognition process
 
 
-#### #Calibration (Native Binary)
+##### Calibration (Native Binary)
 
 1. User places the hand in the sensor's view and follows the directions
 2. If calibration is not successful, user needs to repeat the process
 3. If calibration is successful, user proceeds to recognition process 
 
 
-#### #Sync with Server(Native Binary)
+##### Sync with Server(Native Binary)
 
 1. User Logs in
 2. Application checks the latest Global Model from Server
@@ -240,7 +240,7 @@ Create a software package that provides services for people with hearing and spe
 4. User selects mode
 
 
-#### #Re-installing the Binary
+##### Re-installing the Binary
 
 1. User logs in to the website to download the binary
 2. User installs the binary
@@ -251,17 +251,17 @@ Create a software package that provides services for people with hearing and spe
 #### Expert
 
 
-#### #SignUp (Website)
+##### SignUp (Website)
 
 1. Expert keys in his authentication token(sent via email), which prompts a download for the expert binary
 
 
-#### #Logging in (Native Binary)
+##### Logging in (Native Binary)
 
 1. Expert keys in his authentication key to log in
 
 
-#### #Model Training
+##### Model Training
 
 1. Expert logs in
 2. Expert is asked to connect the Leap Motion sensor if not connected
@@ -285,7 +285,7 @@ Create a software package that provides services for people with hearing and spe
     3. Server updates the Global Model
 
 
-#### #Calibration (Native Binary)
+##### Calibration (Native Binary)
 
 1. Expert places the hand in the sensor's view and follows the directions
 2. If calibration is not successful, expert needs to repeat the process
@@ -299,7 +299,7 @@ Create a software package that provides services for people with hearing and spe
 ####  Overview
 
 
-#### #Client-Server Communication
+##### Client-Server Communication
 
 Our project predominantly uses HTTP to facilitate communication between the client binary and the server. The potential uses cases include updating the global models and training to use the custom gesture model. These requests are HTTP posts which include a JSON payload of authentication tokens and either raw Leap Motion data or trained model
 eg:
@@ -309,18 +309,18 @@ eg:
     model: [a1, a2, a3]<br/>
 }<br/>
 
-#### #User - Binary Interaction
+##### User - Binary Interaction
 
 The user interacts with a UI generated by QT and powered by Python. The binary includes Leap Motion libraries for Python and Javascript that will facilitate communication with the Leap Motion device. The Javascript Leap Motion libraries in conjunction with Three.js allow a visualizer that renders a live skeletal view of the user's ongoing interaction with Leap Motion. The skeletal structure of the hand is rendered by performing calculations with the orientation of the hand and subjecting it to the Phong model of shading. The Python portion of the binary is responsible for
 i. handling requesting JSON data via HTTP outlined in the paragraph above
 ii. interfaces with the Leap Motion to capture data for prediction of gestures
 iii. predicting labels from the model for gestures performed by processing live Leap Motion data using numpy and scipy
 
-#### # Server Model Training and Data processing
+#####  Server Model Training and Data processing
 
 The server persists the raw data that was received into a database, MongoDB. This data is then parsed by the Machine learning toolkit (scikit-learn) with the help of data processing libraries like numpy and scipy and a model is created. This model is then sent out to users so that they have access to the latest gestures and persisted in the database. This is all facilitated via the communication protocols outlined in paragraph 1.
 
-#### # Website
+#####  Website
 
 All website communication happens via the methods and tactics outlined in paragraph 1
 [<img src="https://raw.githubusercontent.com/atah1991/Files/master/Deployment2.png">](https://raw.githubusercontent.com/atah1991/Files/master/Deployment2.png)
@@ -443,7 +443,7 @@ Signs with low scores
 
 |Group 1|Group 2| Group 3|
 |:-------------:|:-------------:|:-------------:|
-|<img src="/wikiresources/signs/group1.png", width=170>|<img src="/wikiresources/signs/group2.png", width=100>|<img src="/wikiresources/signs/group3.png", width=100>|
+|<img src="../..//wikiresources/signs/group1.png", width=170>|<img src="../..//wikiresources/signs/group2.png", width=100>|<img src="../..//wikiresources/signs/group3.png", width=100>|
 
 All the code related to the analysis is placed [here](https://github.com/jhu-oose/2016-group-15/tree/master/ml_analysis).
 <a name="a10"/>
